@@ -1,4 +1,4 @@
-MoodTune — Emotion-Aware Personalized Music Recommendation System ( Currently upgrading old project)
+MoodTune — Emotion-Aware Personalized Music Recommendation System 
 
                    Final Architecture
                     ┌─────────────────────┐
